@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Taif Al Rashdi, a Software Engineering graduate from Oman focused on web development.">
+    <title>Taif Al Rashdi | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Taif AL Rashdi</div>
+
+            <div class="links">
+                <div class="link"><a href="#home">Home</a></div>
+                <div class="link"><a href="#about">About</a></div>
+                <div class="link"><a href="#skills">Skills</a></div>
+                <div class="link"><a href="#experience">Experience</a></div>
+                <div class="link"><a href="#certificates">certificates</a></div>
+                <div class="link"><a href="#projects">Projects</a></div>
+                <div class="link contact-btn"><a href="#contact">Contact</a></div>
+            </div>
+
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()" role="button" tabindex="0" aria-label="Open menu"></i>
+
+            <!-- Mobile menu -->
+            <div class="dropdown">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#certificates">certificates</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()" role="button" tabindex="0" aria-label="Close menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HOME ===================== -->
+    <section id="home" class="hero">
+        <div class="main-container">
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">Hey I'm Taif</h1>
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="400">I'm a <span></span></div>
+                <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="500">
+                    Recent Software Engineering graduate with hands-on exposure to web development, IT support, and applied research. Eager to join a training program to build practical software development skills, contribute to real client projects, and grow within a collaborative team environment.
+                </p>
+                <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="600">
+                    <a href="https://www.linkedin.com/in/taif-al-rashdi-285125391" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/Taif520" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="700">
+                    <!-- TODO: put your CV file in the same folder and name it cv.pdf -->
+                    <a href="cv.pdf" download class="cv-btn">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>Who am I?</h3>
+                    <p>I am a Software Engineering graduate from the University of Technology and Applied Sciences, Ibra.</p>
+                    <p>I am passionate about web development and I am working every day to become a proficient full-stack developer.</p>
+                </div>
+
+                <div class="about-cards" data-aos="fade-left">
+                    <div class="info-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <h4>Education</h4>
+                            <p>Bachelor's Degree in Software Engineering, UTAS Ibra</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Sinaw, Oman</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-language"></i>
+                        <div>
+                            <h4>Languages</h4>
+                            <p>Arabic, English</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+
+            <div class="skills-grid">
+                <!-- Copy one skill-card to add a new skill -->
+                <div class="skill-card" data-aos="zoom-in"><i class="fa-brands fa-html5"></i><h4>HTML</h4></div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"><i class="fa-brands fa-css3-alt"></i><h4>CSS</h4></div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"><i class="fa-brands fa-js"></i><h4>JavaScript</h4></div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="500"><i class="fa-brands fa-github"></i><h4>Git &amp; GitHub</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My Experience</h2>
+
+            <div class="timeline">
+                <!-- Copy one timeline-item to add a new experience -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <span class="date">June 2025 – August 2025</span>
+                    <h3>Technical Support</h3>
+                    <h4>Sinaw Hospital</h4>
+                    <ul>
+                        <li>Provided technical support and troubleshooting for hospital staff, resolving system and connectivity issues</li>
+                        <li>Assisted in maintaining IT systems and network infrastructure to ensure smooth daily operations</li>
+                        <li>Participated in software implementation and delivered user training sessions</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <span class="date">August 2024 – September 2024</span>
+                    <h3>Volunteer Trainee, Information Technology Department</h3>
+                    <h4>Sinaw Hospital</h4>
+                    <ul>
+                        <li>Supported the IT department in daily operations and routine system maintenance, gaining early exposure to a professional technical environment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PUBLISHED RESEARCH ===================== -->
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Certificates</h2>
+
+            <div class="cert-grid">
+                <!-- Copy one cert-card to add a new certificate or paper -->
+                <div class="cert-card" data-aos="fade-up">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <h4>Intelligent Telehealth Care System for Remote Medical Care with Integration to Mobile Hospital Services</h4>
+                    <p>IRJIET, 2025</p>
+                    <a href="https://doi.org/10.47001/IRJIET/2025.905036" target="_blank" rel="noopener noreferrer">View Paper</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My Projects</h2>
+
+            <div class="projects-grid">
+                <!-- Copy one project-card to add a new project.
+                     data-demo = link of the running project (Live demo button)
+                     data-code = GitHub repository link (Code button)
+                     If a link is empty, its button is greyed out and cannot be clicked. -->
+                <div class="project-card" data-aos="fade-up"
+                     data-demo='https://taif520.github.io/expense-tracker/'
+                     data-code='https://github.com/Taif520/expense-tracker'>
+                    <i class="fa-solid fa-wallet"></i>
+                    <h4>Expense Tracker</h4>
+                    <p>A web app to record, categorize and manage personal expenses, with data saved in the browser.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span></div>
+                    <button type="button" class="details-btn">View details</button>
+
+                    <!-- Hidden content that appears inside the pop-up window -->
+                    <div class="project-details" hidden>
+                        <p>A simple web app to record income and expenses and see where the money goes, with data saved in the browser.</p>
+                        <p><strong>Problem:</strong> was spending money every day without really thinking about it. I needed a simple way to track and manage my finances, so I built this app to record my expenses and keep my spending under control.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project details pop-up (one window reused by every project card) -->
+    <div class="modal" id="project-modal" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button type="button" class="modal-close" aria-label="Close">&times;</button>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+            <div class="tags" id="modal-tags"></div>
+            <div class="modal-buttons">
+                <a id="modal-demo" class="demo-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+                <a id="modal-code" class="code-btn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+            <p class="section-sub" data-aos="fade-up">Interested in working together? Reach out through any of these.</p>
+
+            <div class="contact-grid">
+                <!-- TODO: check that the email address is exactly right -->
+                <a class="contact-card" href="mailto:taifsalam38@email.com" data-aos="fade-up">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>taifsalam38@email.com</p>
+                </a>
+                <a class="contact-card" href="tel:+96895373624" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-phone"></i>
+                    <h4>Phone</h4>
+                    <p>+968 95373624</p>
+                </a>
+                <a class="contact-card" href="https://www.linkedin.com/in/taif-al-rashdi-285125391" target="_blank" rel="noopener noreferrer" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <h4>LinkedIn</h4>
+                    <p>My profile</p>
+                </a>
+                <a class="contact-card" href="https://github.com/Taif520" target="_blank" rel="noopener noreferrer" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>GitHub</h4>
+                    <p>My profile</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <p>&copy; 2026 Taif AL Rashdi. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
